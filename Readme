@@ -1,0 +1,53 @@
+🦖 NEXT UTXJ 2026 — Expedición ARK
+
+🌿 Descripción del proyecto
+
+Este proyecto consiste en una línea de tiempo interactiva del evento NEXT UTXJ 2026, diseñada con una temática inspirada en el mundo prehistórico de ARK: Survival Evolved.
+
+La página permite visualizar las actividades, conferencias y experiencias del evento mediante un diseño inspirado en la exploración de una isla llena de dinosaurios.
+
+🦕 Características
+
+Línea de tiempo vertical e interactiva.
+
+Diseño visual inspirado en dinosaurios y ARK.
+
+Registro de conferencias y actividades.
+
+Evidencias fotográficas de las actividades.
+
+Navegación y filtros por día.
+
+Sección de conclusiones por conferencia.
+
+Conclusión final y reto personal.
+
+Visualización de imágenes de evidencia.
+
+📁 Estructura del proyecto
+
+Linea-de-Tiempo/
+│
+├── index.html
+├── README.md
+└── evidencias/
+    ├── imagenes de las actividades
+    └── fotografias de las conferencias
+
+🚀 Tecnologías utilizadas
+
+HTML5
+
+CSS3
+
+JavaScript
+
+🌎 Publicación
+
+El proyecto está preparado para publicarse mediante GitHub Pages, permitiendo consultar la línea de tiempo desde cualquier navegador.
+
+🎯 Objetivo
+
+Documentar las actividades y aprendizajes obtenidos durante NEXT UTXJ 2026 mediante una experiencia visual e interactiva.
+
+Proyecto académico — NEXT UTXJ 2026 🦖
